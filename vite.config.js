@@ -32,5 +32,10 @@ export default defineConfig({
     optimizeDeps: {
       include: ['axe-core']
     }
+  },
+  build: {
+    rollupOptions: {
+      external: ['dflib']
+    }
   }
 })
